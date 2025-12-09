@@ -1,0 +1,12 @@
+@if ( productResource.isLoading() ) {
+    <div class="flex justify-center items-center h-screen">
+        <span class="loading loading-spinner loading-lg"></span>
+    </div>
+}
+
+<!-- Formulario -->
+
+@if ( productResource.hasValue() ) {
+    <!-- Product -->
+    <product-details [product]="productResource.value()"/>
+}
